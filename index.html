@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- ===== Charset and Viewport ===== -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- ===== SEO Meta Tags ===== -->
+  <title>URL Decoder</title>
+  <meta name="description" content="Decode encoded URLs instantly with our free online URL Decoder tool. Convert percent-encoded strings back to readable text in one click.">
+  <meta name="keywords" content="URL Decoder, decode URL online, percent-encoding decoder, URL decoding tool, URL unescape, free URL decoder, online URL decode tool, URL parser, decode web URL, convert encoded URLs">
+  <meta name="author" content="Mukesh Kushwaha">
+  <link rel="canonical" href="https://mukeshkushwahae.github.io/url-decoder/">
+  <!-- ===== Favicon and Icons ===== -->
+  <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="./favicon-16x16.png">
+  <link rel="shortcut icon" href="./favicon.ico">
+  <!-- ===== Robots and Crawlers ===== -->
+  <meta name="robots" content="index, follow">
+  <meta name="googlebot" content="index, follow">
+  <meta name="bingbot" content="index, follow">
+  <!-- ===== CSS File ===== -->
+  <link rel="stylesheet" href="./assets/css/style.min.css">
+</head>
+<body>
+  <!-- ===== URL Decoder Form ===== -->
+  <div class="form-wrapper">
+    <form>
+      <div>
+        <label for="inputUrl" class="form-label">Enter Encoded URL:</label>
+        <input type="text" id="inputUrl" class="form-control" placeholder="https%3A%2F%2Fexample.com" autocomplete="off"/>
+      </div>
+      <div class="button-group">
+        <button type="button" id="decodeBtn" class="button">Decode</button>
+        <button type="button" id="copyBtn" class="button">Copy</button>
+        <button type="button" id="clearBtn" class="button">Clear</button>
+      </div>
+      <div id="decodedUrlHidden" class="hidden">
+        <label for="decodedUrl" class="form-label">Decoded URL:</label>
+        <input type="text" id="decodedUrl" class="form-control" readonly=""/>
+      </div>
+    </form>
+  </div>
+  <!-- ===== JavaScript File ===== -->
+  <script src="./assets/js/main.min.js"></script>
+</body>
+</html>
